@@ -1,0 +1,50 @@
+{
+  "features": [
+    "latitude",
+    "longitude",
+    "elevation_m",
+    "annual_rain_mm",
+    "mean_tmax_c",
+    "vpd_kpa",
+    "ndvi_mean",
+    "spi_3month",
+    "dry_months",
+    "heat_stress",
+    "drought_stress",
+    "species_enc",
+    "state_enc"
+  ],
+  "species_list": [
+    "Shorea robusta (Sal)"
+  ],
+  "states_list": [
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chhattisgarh",
+    "Goa",
+    "Gujarat",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Odisha",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Unknown",
+    "Uttar Pradesh",
+    "West Bengal"
+  ],
+  "auc": 0.4514,
+  "pr_auc": 0.3819,
+  "f1": 0.32,
+  "cv_mean": 0.5784,
+  "n_records": 403,
+  "n_species": 1,
+  "n_states": 21
+}
